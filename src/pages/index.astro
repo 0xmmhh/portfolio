@@ -8,9 +8,63 @@
 		<link rel="icon" href="/favicon.ico" />
 		<meta name="viewport" content="width=device-width" />
 		<meta name="generator" content={Astro.generator} />
-		<title>Astro</title>
+		<title>Maciej Hawrot — Software Engineer</title>
 	</head>
 	<body>
-		<h1>Astro</h1>
+		<aside aria-label="Navigation">
+			<a href="#top">logo</a>
+			<nav>
+				<a href="#about">About</a>
+				<a href="#graftui">graftui</a>
+				<a href="#homelab">Homelab</a>
+				<a href="#skills">Skills</a>
+				<a href="#contact">Contact</a>
+			</nav>
+			<a href="mailto:">Write me</a>
+			<div>me block</div>
+		</aside>
+		<main id="top">
+			<header>
+				<h1>Maciej Hawrot</h1>
+				<p>open to work · remote or Wrocław, Poland</p>
+			</header>
+			<a href="mailto:">composer</a>
+			<article id="about">
+				<p>I'm a Computer Science student and a Software Engineering Intern at ShipStation Global, building full-stack web apps. My main interest is backend: REST APIs, data processing, and well-structured, maintainable, well-tested code.</p>
+				<p>Day to day it's C# / .NET with ASP.NET Core and EF Core, plus React + TypeScript. Outside work I build developer tools like graftui and run a self-hosted homelab on Proxmox.</p>
+				<ul aria-label="Languages">
+					<li>polish</li>
+					<li>english</li>
+					<li>spanish</li>
+				</ul>
+			</article>
+			<article id="graftui">
+				<h2>graftui — what it does, visually</h2>
+				<p>A terminal wrapper around the git CLI: it runs the real git commands and visualizes what each one does to the repo. Safe by default — unsafe merges are refused, conflicts are aborted automatically and operations can be undone.</p>
+				<img src="/assets/merge.gif" alt="Screen recording of graftui animating a git merge: a branch leaves main and merges back." />
+				<ul aria-label="What graftui shows">
+					<li>merge</li>
+					<li>changes</li>
+					<li>conflict</li>
+					<li>undo</li>
+					<li>switch</li>
+				</ul>
+				<p>
+					<a href="https://graftui.app/">graftui.app ↗</a>
+					<a href="https://github.com/0xmmhh/graftui">source ↗</a>
+				</p>
+			</article>
+			<article id="homelab">
+				homelab post
+				<div>thread</div>
+			</article>
+			<article id="skills">skills post</article>
+			<article id="contact">contact post</article>
+		</main>
+		<aside aria-label="Work and links">
+			<section>Now</section>
+			<section>Elsewhere</section>
+			<div>duck</div>
+		</aside>
 	</body>
 </html>
